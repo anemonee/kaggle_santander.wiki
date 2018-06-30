@@ -5,14 +5,25 @@
 - Feature importance can be understood by seeing correlations of columns (in training data) versus the target variable
 - This seems to be [time series data](https://www.kaggle.com/mortido/digging-into-the-data-time-series-theory) which means techniques that relate to time series data should be used, I guess
 
+### Questions to answer
+
+1. Since 95% of values are zero and this is banking data, could it be that the values in each column represent daily transactions?
+
+
 ## Data
 
 - Number of features: 4992 (some zero features in training data, but none in testing 🤷🏽‍♂️)
 - Target feature: 1 (numerical)
 
+
+
 ### Data Split
 
 4459 training, 49342 testing 
+
+1. More than 95% of the values in the training set are zeroes
+2. The log of the target has a much nicer distribution than the target value itself.
+
 
 ### Feature importance
 
@@ -20,6 +31,9 @@
 
 ## Kaggle Kernels
 
+### BEST
+
+Located [here](https://www.kaggle.com/tunguz/yaeda-yet-another-eda). Many useful insights on the data.
 ### scirpus "Cut and Run"
 
 Located [here](https://www.kaggle.com/scirpus/cut-and-run) 
